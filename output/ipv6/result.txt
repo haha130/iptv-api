@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-10 07:17:39,http://go.kdsvip.top/ysp/cctv2$订阅源
+2026-12-11 09:20:48,http://go.kdsvip.top/ysp/cctv2$订阅源
 
 📺央视频道,#genre#
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
@@ -8,6 +8,7 @@ CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
+CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 
 💰央视付费频道,#genre#
@@ -17,8 +18,10 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
 重庆卫视,http://go.kdsvip.top/ysp/cqws$订阅源
 东南卫视,http://go.kdsvip.top/ysp/dnws$订阅源
+甘肃卫视,http://go.kdsvip.top/ysp/gsws$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
+贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
@@ -29,23 +32,21 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
 西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
+新疆卫视,http://go.kdsvip.top/ysp/xjws$订阅源
+云南卫视,http://go.kdsvip.top/ysp/wnws$订阅源
 
 ☘️吉林频道,#genre#
 长白朝语,http://hplayer1.juyun.tv:80/camera/11344136.m3u8$订阅源
 
 🎬电影频道,#genre#
 天映经典,https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8$订阅源
-龙祥电影,http://epg.pw/stream/2b3cd7837810fc1db41fef2ff391b68aecffb09d57febe61d20bde39187865e7.m3u8$订阅源
 
 🎥咪咕直播,#genre#
 
 🏀体育频道,#genre#
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
-足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
 
 🪁动画频道,#genre#
-优漫卡通,https://epg.pw/stream/9a50e666912cb82bd584eb50bb030b7f654275ed05a586ef3c63ac39789df94b.m3u8$订阅源
-金鹰卡通,https://epg.pw/stream/10c162a19187277452e11fbe6cc81e691467a45e9aaa62427d2ba9ed3d5254b9.m3u8$订阅源
 河北少儿科教,https://event.pull.hebtv.com/jishi/shaoerkejiao.m3u8$订阅源
 海绵宝宝,https://live.metshop.top/douyu/3949681$订阅源
 中华小当家,https://live.metshop.top/huya/11342413$订阅源
@@ -55,6 +56,7 @@ CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 漫画解说,https://www.goodiptv.club/douyu/5907076$订阅源
 
 🎵音乐频道,#genre#
+CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 
 🏛经典剧场,#genre#
 笑傲江湖,https://live.metshop.top/huya/26355790$订阅源
