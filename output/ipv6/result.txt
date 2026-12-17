@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-17 03:08:49,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-17 09:28:55,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -38,8 +38,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
-河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
 河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
+河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
 辽宁卫视,http://go.kdsvip.top/ysp/lnws$订阅源
@@ -60,6 +60,7 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 🎬电影频道,#genre#
 天映经典,https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8$订阅源
 东森洋片,https://iptv.yang-1989.xyz/tw/sdstcq.m3u8$订阅源
+东森洋片,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8$订阅源
 
 🎥咪咕直播,#genre#
 
