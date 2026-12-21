@@ -1,10 +1,11 @@
 🕘️更新时间,#genre#
-2026-12-21 07:17:42,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-22 01:49:35,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
@@ -64,6 +65,7 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 靖天映画,http://ktpremium.world:2095/live/80996723/20332/900862.ts$订阅源
 靖天戏剧,http://ktpremium.world:2095/live/80996723/20332/918600.ts$订阅源
 天映经典,https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8$订阅源
+无线星河,http://ktpremium.world:2095/live/80996723/20332/492384.ts$订阅源
 东森洋片,https://iptv.yang-1989.xyz/tw/sdstcq.m3u8$订阅源
 
 🎥咪咕直播,#genre#
