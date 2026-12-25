@@ -1,11 +1,10 @@
 🕘️更新时间,#genre#
-2026-12-25 08:06:41,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-25 23:41:17,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
-CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1798189628&sign=febb5201324c9e78dc569de40f835c57&major_anchor_level=common&exp_hrchy=w1&arch_hrchy=w1&t_id=037-202612181707075290ED3B0D4C8B08A409-Ja39Za$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
@@ -15,9 +14,11 @@ CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
 CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
+CCTV-11,http://go.kdsvip.top/ysp/cctv11$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
+CCTV-14,http://go.kdsvip.top/ysp/cctv14$订阅源
 CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 CCTV-16,http://cdn5.163189.xyz/163189/cctv16$订阅源
@@ -29,7 +30,7 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
-浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
@@ -91,8 +92,8 @@ CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 🏛经典剧场,#genre#
 笑傲江湖,https://live.metshop.top/huya/26355790$订阅源
 天龙八部,https://live.metshop.top/huya/23903123$订阅源
-鹿鼎记,https://lunbo.ottiptv.cc/yy/1354658049$订阅源
 鹿鼎记,https://live.metshop.top/huya/23650774$订阅源
+鹿鼎记,https://lunbo.ottiptv.cc/yy/1354658049$订阅源
 仙剑奇侠传,https://live.ottiptv.cc/yy/1382749903$订阅源
 仙剑奇侠传,https://live.metshop.top/yy/1382749903$订阅源
 西游记,https://live.ottiptv.cc/huya/26355861$订阅源
@@ -101,8 +102,8 @@ CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 三国演义,https://live.metshop.top/huya/11602081$订阅源
 水浒传,https://live.ottiptv.cc/yy/1353873252$订阅源
 新白娘子传奇,https://live.ottiptv.cc/yy/1354490667$订阅源
-新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354930969$订阅源
 新白娘子传奇,https://live.metshop.top/yy/1354490667$订阅源
+新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354930969$订阅源
 封神榜,https://live.ottiptv.cc/huya/29465849$订阅源
 封神榜,https://lbds.us.ci/29465849$订阅源
 封神榜,https://live.metshop.top/huya/29465849$订阅源
