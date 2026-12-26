@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-26 07:54:05,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-26 22:54:23,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -15,13 +15,14 @@ CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
 CCTV-8,http://go.kdsvip.top/ysp/cctv8$订阅源
 CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
 CCTV-11,http://go.kdsvip.top/ysp/cctv11$订阅源
+CCTV-11,http://www.ikerobot.com:1234/667987558$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
-CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-14,http://go.kdsvip.top/ysp/cctv14$订阅源
+CCTV-14,https://event.pull.hebtv.com/jishi/cp2.m3u8$订阅源
 CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
-CCTV-16,http://cdn5.163189.xyz/163189/cctv16$订阅源
+CCTV-16,http://cdn5.163189.xyz/163189/cctv16-2$订阅源
 CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 CCTV-17,http://cdn5.163189.xyz/163189/cctv17$订阅源
 CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
@@ -30,6 +31,7 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
@@ -41,8 +43,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
-河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 河南卫视,http://go.kdsvip.top/ysp/henws$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
@@ -72,8 +74,11 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 CCTV-5,http://go.kdsvip.top/ysp/cctv5$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 广东体育,http://cdn5.163189.xyz/163189/gdty$订阅源
+足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
 
 🪁动画频道,#genre#
+优漫卡通,https://epg.pw/stream/9a50e666912cb82bd584eb50bb030b7f654275ed05a586ef3c63ac39789df94b.m3u8$订阅源
+金鹰卡通,https://epg.pw/stream/10c162a19187277452e11fbe6cc81e691467a45e9aaa62427d2ba9ed3d5254b9.m3u8$订阅源
 河北少儿科教,https://event.pull.hebtv.com/jishi/shaoerkejiao.m3u8$订阅源
 海绵宝宝,https://live.metshop.top/douyu/3949681$订阅源
 中华小当家,https://live.metshop.top/huya/11342413$订阅源
